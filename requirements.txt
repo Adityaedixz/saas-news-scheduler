@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+SQLAlchemy
+alembic
+httpx
+feedparser
+beautifulsoup4
+tzdata
+pytest
